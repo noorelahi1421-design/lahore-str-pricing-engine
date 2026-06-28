@@ -1,0 +1,13 @@
+{
+  "city": "Lahore",
+  "neighborhood": "DHA phase 5",
+  "bedrooms": 2,
+  "bathrooms": 2,
+  "guest_capacity": 4,
+  "furnishing_quality": "premium",
+  "parking": true,
+  "self_check_in": true,
+  "amenities_score": 32,
+  "rating": 4.85,
+  "reviews": 12
+}

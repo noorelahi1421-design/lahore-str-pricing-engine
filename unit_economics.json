@@ -1,0 +1,17 @@
+{
+  "monthly_rent_pkr": 180000,
+  "internet_pkr": 8000,
+  "utilities_pkr": 35000,
+  "staff_pkr": 10000,
+  "maintenance_reserve_pkr": 12000,
+  "furnishing_depreciation_pkr": 25000,
+  "cleaning_pkr_per_turnover": 2500,
+  "laundry_pkr_per_turnover": 1200,
+  "consumables_pkr_per_booked_night": 650,
+  "platform_fee_rate": 0.15,
+  "tax_rate": 0.0,
+  "discount_rate": 0.05,
+  "avg_stay_nights": 2.2,
+  "regulatory_risk_score": 0.25,
+  "risk_penalty_pkr": 10000
+}

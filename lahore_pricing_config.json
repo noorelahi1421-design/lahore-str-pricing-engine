@@ -1,0 +1,30 @@
+{
+  "currency": "PKR",
+  "fx_pkr_per_usd": 280,
+  "round_to": 250,
+  "price_floor_multiplier": 0.65,
+  "price_ceiling_multiplier": 1.65,
+  "price_elasticity": 1.75,
+  "max_occupancy_probability": 0.85,
+  "min_occupancy_probability": 0.04,
+  "seasonality": {
+    "1": 0.92,
+    "2": 1.04,
+    "3": 1.02,
+    "4": 1.12,
+    "5": 0.86,
+    "6": 0.98,
+    "7": 0.96,
+    "8": 0.97,
+    "9": 0.99,
+    "10": 1.03,
+    "11": 1.08,
+    "12": 1.10
+  },
+  "quality_multiplier": {
+    "budget": 0.88,
+    "standard": 1.0,
+    "premium": 1.14,
+    "luxury": 1.3
+  }
+}

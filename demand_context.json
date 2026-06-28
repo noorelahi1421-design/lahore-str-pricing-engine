@@ -1,0 +1,9 @@
+{
+  "year": 2026,
+  "month": 11,
+  "base_occupancy": 0.30,
+  "weekend_share": 0.27,
+  "lead_time_days": 14,
+  "event_multiplier": 1.12,
+  "occupancy_shock": 1.0
+}
