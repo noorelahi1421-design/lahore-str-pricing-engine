@@ -1,6 +1,6 @@
 # Lahore Short-Term Rental Pricing Engine
 
-This is a Lahore-first pricing and unit-economics engine for Airbnb-style sub-lease decisions.
+This is a pricing and unit-economics engine for Airbnb-style sub-lease decisions.
 
 It answers:
 
